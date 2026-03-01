@@ -38,14 +38,14 @@ npx shadcn@latest mcp init --client vscode
 ```
 
 It will do the following:
-✔ Configuring MCP server in the vscode(.vscode/mcp.json).
-✔ Installing dependencies.
+- ✔ Configuring MCP server in the vscode(.vscode/mcp.json).
+- ✔ Installing dependencies.
 
 Don't forget to add registry in the components.json.
 
 And finally, go to .vscode/mcp.json to start.
 
-
+----
 This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
 
 ## Learn More
