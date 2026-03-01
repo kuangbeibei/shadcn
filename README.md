@@ -1,8 +1,21 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
-
 ## Getting Started
 
-First, run the development server:
+The app is initialized shadcn/ui by running the following command:
+
+```bash
+npx shadcn@latest init
+```
+
+Unlike libraries where you install everything at once, with shadcn, you add components as you need them. This keeps your bundle size tiny.
+eg.
+
+```bash
+npx shadcn-ui@latest add button
+```
+
+This will create a new folder: components/ui/button.tsx.
+
+Then, run the development server:
 
 ```bash
 npm run dev
@@ -16,7 +29,22 @@ bun dev
 
 Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## shadcn MCP Server
+
+By running this command:
+
+```base
+npx shadcn@latest mcp init --client vscode
+```
+
+It will do the following:
+✔ Configuring MCP server in the vscode(.vscode/mcp.json).
+✔ Installing dependencies.
+
+Don't forget to add registry in the components.json.
+
+And finally, go to .vscode/mcp.json to start.
+
 
 This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
 
